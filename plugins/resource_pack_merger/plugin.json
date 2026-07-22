@@ -1,0 +1,1 @@
+{"id":"resource_pack_merger","name":"Resource Pack Merger","version":"1.0.0","author":"Nova","description":"Merge any number of music resource packs into one pack with ordered priority.","studio_api":1,"entry":"plugin.py"}

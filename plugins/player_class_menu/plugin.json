@@ -1,0 +1,9 @@
+{
+  "id": "player_class_menu",
+  "name": "Player & Recruit Creation",
+  "version": "1.1.0",
+  "author": "Nova",
+  "description": "Enable built-in player and recruit classes, including Ori and Monster recruits while keeping Ori out of player creation, without the custom class builder.",
+  "studio_api": 1,
+  "entry": "plugin.py"
+}

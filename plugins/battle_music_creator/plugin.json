@@ -1,0 +1,9 @@
+{
+  "id": "battle_music_creator",
+  "name": "Battle Music Creator",
+  "version": "1.1.0",
+  "author": "Nova",
+  "description": "Build weighted Soulbound battle-music resource packs from OGG files.",
+  "studio_api": 1,
+  "entry": "plugin.py"
+}
